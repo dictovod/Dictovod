@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="254" viewBox="0 0 1000 254" role="img" aria-labelledby="title">
+<title id="title">Время запуска 1.9 в секундах до статуса «Слушаю»</title>
+<rect width="1000" height="254" fill="#0c1c2e" rx="20"/>
+<g font-family="Segoe UI,DejaVu Sans,sans-serif" fill="#eaf4fb" font-size="23">
+<text x="34" y="46" font-size="17" letter-spacing="2" fill="#a5c4d5">ДО СТАТУСА «СЛУШАЮ»  /  СЕКУНДЫ</text>
+<g stroke="#274354"><path d="M250 66v132 M410 66v132 M570 66v132 M730 66v132 M890 66v132"/></g>
+<text x="34" y="109">Первый запуск</text><text x="34" y="177">Повторный</text>
+<rect x="250" y="85" width="568" height="28" rx="6" fill="#72b6ef"/>
+<rect x="250" y="153" width="235.2" height="28" rx="6" fill="#5cf2c8"/>
+<text x="834" y="108" font-weight="bold">3,55</text><text x="502" y="176" font-weight="bold">1,47</text>
+<g font-size="17" fill="#a5c4d5" text-anchor="middle"><text y="226" x="250">0</text><text y="226" x="410">1</text><text y="226" x="570">2</text><text y="226" x="730">3</text><text y="226" x="890">4</text></g>
+</g></svg>
