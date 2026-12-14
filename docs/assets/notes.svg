@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="156" height="46" viewBox="0 0 156 46" role="img" aria-label="Релиз 2.4">
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="46" viewBox="0 0 156 46" role="img" aria-label="Релиз 2.5">
 <rect width="156" height="46" rx="10" fill="#223850"/>
 <path d="M14 13h16v20H14zM18 18h8m-8 5h8m-8 5h4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="44" y="29" fill="#fff" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="bold">Релиз 2.4</text>
+<text x="44" y="29" fill="#fff" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="16" font-weight="bold">Релиз 2.5</text>
 </svg>
