@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="docs/assets/dictovod.svg" width="100%" alt="Диктовод 2.5 — голосовой ввод без интернета для Windows x64">
+  <img src="docs/assets/dictovod.svg" width="100%" alt="Диктовод 2.6 — голосовой ввод без интернета для Windows x64">
 </p>
 
 <p align="center">
-  <a href="https://github.com/dictovod/Dictovod/releases/download/v2.5/Dictovod_v2.5_app.zip"><img alt="Скачать ZIP • 1,34 ГБ" src="docs/assets/download.svg"></a>
-  <a href="https://github.com/dictovod/Dictovod/releases/tag/v2.5"><img alt="Релиз 2.5" src="docs/assets/notes.svg"></a>
+  <a href="https://github.com/dictovod/Dictovod/releases/download/v2.6/Dictovod_v2.6_app.zip"><img alt="Скачать ZIP • 1,34 ГБ" src="docs/assets/download.svg"></a>
+  <a href="https://github.com/dictovod/Dictovod/releases/tag/v2.6"><img alt="Релиз 2.6" src="docs/assets/notes.svg"></a>
   <a href="https://t.me/Dictovod"><img alt="Чат проекта в Telegram" src="docs/assets/chat.svg"></a>
 </p>
 
 **Диктовод** печатает русскую речь там, где стоит текстовый курсор. Откройте Блокнот, поставьте курсор на пустую строку и скажите «Встречаемся завтра в десять утра». После паузы текст появится в документе. Отдельной фразой «Сохранить» можно вызвать Ctrl+S.
 
-[Быстрый старт](#быстрый-старт) · [Команды](#голосовые-команды) · [Замеры](docs/performance.md) · [Проверка ZIP](docs/release-2.5.md#проверка-файла) · [Сообщить об ошибке](https://github.com/dictovod/Dictovod/issues/new)
+[Быстрый старт](#быстрый-старт) · [Команды](#голосовые-команды) · [Замеры](docs/performance.md) · [Проверка ZIP](docs/release-2.6.md#проверка-файла) · [Сообщить об ошибке](https://github.com/dictovod/Dictovod/issues/new)
 
 ## Веб-студия голоса без интернета
 
@@ -22,17 +22,17 @@
 
 Вставьте по одной фразе на строку. Нажмите **Озвучить**, проверьте результат на слух и скачайте нужные WAV. Для синтеза своим голосом нужен AVX2. В комплекте веса OmniVoice Q8_0 для некоммерческого использования по CC BY-NC 4.0.
 
-[Установка, пример озвучки и исправление произношения](docs/release-2.5.md)
+[Установка, пример озвучки и исправление произношения](docs/release-2.6.md)
 
 ## Быстрый старт
 
-1. Скачайте [Dictovod_v2.5_app.zip](https://github.com/dictovod/Dictovod/releases/download/v2.5/Dictovod_v2.5_app.zip) и [сверьте SHA-256](docs/release-2.5.md#проверка-файла).
+1. Скачайте [Dictovod_v2.6_app.zip](https://github.com/dictovod/Dictovod/releases/download/v2.6/Dictovod_v2.6_app.zip) и [сверьте SHA-256](docs/release-2.6.md#проверка-файла).
 2. Создайте отдельную папку, например `C:\Dictovod`. Извлеките в неё Dictovod.exe. Оставьте 3 ГБ свободного места на диске профиля Windows.
 3. Запустите Dictovod.exe и дождитесь подготовки компонентов. Повышение прав не требуется.
 4. Дождитесь статуса **«Слушаю»**. Если видите «Готов» или «Пауза», нажмите **▶**. Сначала попробуйте диктовку в пустом документе.
 
 > [!IMPORTANT]
-> Это демоверсия. В версии 2.5 диктовка доступна до **31 декабря 2027 года, 00:00 по местному времени**. Микрофон по умолчанию включается при запуске. Управлять этим можно через **☰ → Автостарт**.
+> Это демоверсия. В версии 2.6 диктовка доступна до **31 декабря 2027 года, 00:00 по местному времени**. Микрофон по умолчанию включается при запуске. Управлять этим можно через **☰ → Автостарт**.
 
 ## Знакомство с Диктоводом
 
@@ -92,6 +92,6 @@ Piper 1.9.1 загружает голос один раз при включен�
 
 ## Поддержка
 
-[Обсудить в Telegram](https://t.me/Dictovod) · [Сообщить об ошибке](https://github.com/dictovod/Dictovod/issues/new) · [История версии 2.5](docs/release-2.5.md)
+[Обсудить в Telegram](https://t.me/Dictovod) · [Сообщить об ошибке](https://github.com/dictovod/Dictovod/issues/new) · [История версии 2.6](docs/release-2.6.md)
 
 Если что-то не работает, укажите версию Windows, статус в окне и шаги для повторения ошибки. Перед отправкой журнала удалите личные данные и текст диктовки.
