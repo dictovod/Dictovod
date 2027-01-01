@@ -9,6 +9,8 @@
   <a href="https://t.me/Dictovod"><img alt="Чат проекта в Telegram" src="docs/assets/chat.svg"></a>
 </p>
 
+**Android 8+ · [Диктовод — Запись (VoiceTake 1.0)](https://github.com/dictovod/Dictovod/releases/tag/v1.0-voicetake)** · Тестовая версия для записи и сравнения голосовых дублей в WAV. [Как записать первый дубль](docs/VoiceTake.md)
+
 **Диктовод** печатает русскую речь там, где стоит текстовый курсор. В Windows откройте Блокнот, поставьте курсор на пустую строку и скажите «Встречаемся завтра в десять утра». После паузы текст появится в документе. Отдельной фразой «Сохранить» можно вызвать Ctrl+S.
 
 [Быстрый старт](#быстрый-старт) · **[Настройки dictovod_settings.ini](docs/dictovod_settings.ini.md)** · [Команды](#голосовые-команды) · [Замеры](docs/performance.md) · [Проверка ZIP](docs/release-3.3.2.md#проверка-файла) · [Сообщить об ошибке](https://github.com/dictovod/Dictovod/issues/new)
